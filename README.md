@@ -1,2 +1,4 @@
 #Mi Primer Repositorio
-ESte es un proyecto de prueba para aprender Git.
+Este es un proyecto de prueba para aprender Git.
+## Nueva Funcionalidad
+Detalles de la nueva funcionalidad
